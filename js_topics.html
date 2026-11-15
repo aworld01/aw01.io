@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topics</title>
+</head>
+<body>
+    <h1 style="text-align: center;">TOPICS</h1>
+
+    <h3 id="heading3">javaScript is a syncrones and single threaded programming language</h3>
+    <p>2:50:20/3:25:10 > webDesigning</p>
+
+    <dl>
+        <dt>pexels.com(walpapers)</dt>
+            <dd>to download walpapers.</dd>
+        <dt>Eye Dropper (extension for chrome)</dt>
+            <dd>This is a color picker.</dd>
+
+        <h3>DOM (Document Object Model)</h3>
+        <dt>script:src</dt>
+            <dd>to generate script source link.</dd>
+        <dt>&lt;script src="./02.js" defer&gt;</script></dt>
+            <dd>best way to link javaScript file in head tag</dd>
+        <dt>console.dir(window.document);</dt>
+            <dd>to see document structure.</dd>
+        <dt>console.dir(document);</dt>
+            <dd>to see document structure in shortscript.</dd>
+        <dt>console.log(document);</dt>
+            <dd>to see document structure in shortscript.</dd>
+    </dl>
+
+    <h4>Select element getElementById</h4>
+    <pre>
+        const x = document.getElementById("heading1");
+        console.log(x); //to see data.
+    </pre>
+    <pre>
+        const x = document.getElementById("heading1");
+        console.dir(x); //to see data structure.
+    </pre>
+
+    <h4>Select element using query selector</h4>
+    <pre>
+        const x = document.querySelector("h1"); // it works like css selector
+        console.log(x);
+    </pre>
+    <pre>
+        const x = document.querySelector("#heading1"); // it works like css selector
+        console.log(x);
+    </pre>
+    <pre>
+        const paras = document.querySelectorAll("p"); // it selects multiple items and returns a node list
+        console.log(paras);
+    </pre>
+
+    <h4>textContent and innerText</h4>
+    <p>&lt;h1 id="heading1"&gt;Hello &lt;span style="display: none;"&gt;world!&lt;/span&gt; &lt;/h1&gt;</p>
+    <pre>
+        const heading = document.getElementById("heading1");
+        const content1 = heading.textContent; //this will return inside and outside element
+        const content2 = heading.innerText; //this will return only outside element
+        console.log(content1);
+        console.log(content2);
+    </pre>
+
+    <h4>Change element text</h4>
+    <pre>
+        const heading = document.getElementById("heading1");
+        console.log(heading.textContent);
+        heading.textContent = "This is something else";
+        console.log(heading.textContent);
+    </pre>
+
+    <h4>Change element style</h4>
+    <pre>
+        const heading = document.getElementById("heading1");
+        console.log(heading.style); //to see all properties of style
+    </pre>
+    <pre>
+        const heading = document.getElementById("heading1");
+        heading.style.color = "blue";
+        heading.style.textAlign = "center"; // use (textAlign) instead of (text-align)
+    </pre>
+
+    <h4>getAttribute</h4>
+    <p>&lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;</p>
+    <pre>
+        const data = document.querySelector("a");
+        console.log(data.getAttribute("href"));
+    </pre>
+
+    <h4>setAttribute</h4>
+    <p>&lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;</p>
+    <pre>
+        const data = document.querySelector("a");
+        console.log(data.getAttribute("href"));
+        data.setAttribute("href", "https://facebook.com");
+        console.log(data.getAttribute("href"));
+    </pre>
+
+</body>
+</html>
