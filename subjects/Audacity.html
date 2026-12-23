@@ -1,96 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Audacity 3.2.1</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audacity 3.2.1 · artificialWorld01</title>
+<meta name="description" content="Keyboard shortcuts and effect settings.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="../images/star.png">
+<link rel="stylesheet" href="../style.css">
+<script src="../script/menu.js" defer></script>
 </head>
 <body>
-
-    <h1>Audacity 3.2.1</h1>
-    <pre>
-        <b>Duble Click</b>: Select Full Track
-        <b>Home</b>: Goto start
-        <b>P</b>: Pause/Play
-        <b>R</b>: Record
-        <b>Spacebar</b>: Play/Stop
-        <b>Ctrl+1</b>: ZoomIn
-        <b>Ctrl+3</b>: ZoomOut
-        <b>Ctrl+X</b>: Cut
-        <b>Ctrl+C</b>: Copy
-        <b>Ctrl+V</b>: Paste
-        <b>Ctrl+I</b>: Split Clip
-        <b>Ctrl+L</b>: Silence audio selection
-        <b>Ctrl+Z</b>: Undo
-        <b>Ctrl+Shift+Z</b>: Redo
-        <b>Ctrl+O</b>: Import Audio
-        <b>Ctrl+Shift+I</b>: Import Audio in new path
-        <b>Shift+U</b>: Mute/Unmute
-        <b>Shift+R</b>: Record New Track
-        <b>Select, Delete</b>: Delete
-        <b>Fit selection to width</b>: Ctrl+E
-        <b>Fit Project to width</b>: Ctrl+F
-
-        <h2>Remove Noise</h2>
-        1: Select some noisy part
-        2: Goto: /Effect/Noise Removal and Repair/Noise Reduction/Get Noise Profile
-        3: Select All, /Effect/Noise Removal and Repair/Noise Reduction/OK
-        
-        <h2>Normalize</h2>
-        /Effect/Volume and Compression/Normalize/:-
-            Remove DC offset [center on 0.0 vertically];
-            Normalize peak amplitude to: -1.0 dB;
-
-        <h2>Compression</h2>
-        1: Select All
-        2: Goto: /Effect/Volume and Compression/Compressor/:-
-            Threshold: -7 dB;
-            Noise Floor: -40 dB;
-            Ratio: 3.5:1;
-            Attack Time: 0.10 secs;
-            Release Time: 1.0 secs;
-            Make-up gain for 0 dB after compressing
-
-        <h2>Reverb</h2>
-        1: Select All
-        2: Goto: /Effect/Delay and Reverb/Reverb/:-
-            Room Size: 60 %;
-            Pre-delay: 10 ms;
-            Reverberance: 50 %;
-            Damping: 40 %;
-            Tone Low: 100 %;
-            Tone High: 100 %;
-            Wet Gain: -2 dB;
-            Dry Gain: -1 dB;
-            Stereo Width: 100 %;
-
-        <h2>Graphic EQ</h2>
-        1: Select All
-        2: Goto: /Effect/EQ and Filters/Graphic EQ/:-
-            leftSide = Base
-            rightSide = Treble
-
-        <h2>Filter Curve EQ</h2>
-        1: Select All
-        2: Goto: /Effect/EQ and Filters/Filter Curve EQ/:-
-            Set by your choice
-
-        <h2>Base and Treble</h2>
-        1: Select All
-        2: Goto: /Effect/EQ and Filters/Base and Treble/:-
-            Base: 0.0 dB;
-            Treble: 10.0 dB;
-            Volume: 0.0 dB;
-
-        <h2>Eco</h2>
-        1: Select All
-        2: Goto: /Effect/Delay and Reverb/Eco/:-
-            Delay time: 1 secs;
-            Decay factor: 0.06;
-    </pre>
-    <p><b>Export as WAV</b></p>
-    <a href="work_on_audacity.html">Work on Audacity</a>
-    
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="../index.html"><img src="../images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="../index.html">Home</a></li><li><a href="../cheatsheets.html">Cheatsheets</a></li><li><a href="englishSpoken/englishToHindi.html">English</a></li><li><a href="date_calculator.html">Date Calculator</a></li><li><a href="../sites.html">Useful Sites</a></li><li><a href="../about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>Audacity 3.2.1</h1><p>Keyboard shortcuts and effect settings.</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Video, Audio &amp; 3D</h2><nav aria-label="Video, Audio &amp; 3D"><a href="blender/blender.html">Blender</a><a href="blender/blender_3.0.1.html">Blender basics</a><a href="blender/blender_3.0.1_edit-mode.html">Blender edit mode</a><a href="blender/camera_settings.html">Blender camera</a><a href="blender/video_editing_with_Blender.html">Video editing</a><a href="Audacity.html" aria-current="page">Audacity 3.2.1</a><a href="work_on_audacity.html">Audacity voice workflow</a></nav><a class="all" href="../cheatsheets.html">All topics →</a></aside><div class="content">
+<input class="find" type="search" id="filter" placeholder="Search shortcuts" aria-label="Search shortcuts"><p id="none" hidden>No matches.</p><section class="panel"><h2>Shortcuts</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Double-click</td><td>Select the whole clip</td></tr><tr data-item><td>Home</td><td>Go to the start</td></tr><tr data-item><td>P</td><td>Pause</td></tr><tr data-item><td>R</td><td>Record</td></tr><tr data-item><td>Spacebar</td><td>Play / stop</td></tr><tr data-item><td>Ctrl + 1</td><td>Zoom in</td></tr><tr data-item><td>Ctrl + 3</td><td>Zoom out</td></tr><tr data-item><td>Ctrl + X</td><td>Cut</td></tr><tr data-item><td>Ctrl + C</td><td>Copy</td></tr><tr data-item><td>Ctrl + V</td><td>Paste</td></tr><tr data-item><td>Ctrl + I</td><td>Split clip</td></tr><tr data-item><td>Ctrl + L</td><td>Silence the selected audio</td></tr><tr data-item><td>Ctrl + Z</td><td>Undo</td></tr><tr data-item><td>Ctrl + Shift + Z</td><td>Redo</td></tr><tr data-item><td>Ctrl + Shift + I</td><td>Import audio</td></tr><tr data-item><td>Ctrl + O</td><td>Open a file</td></tr><tr data-item><td>Shift + U</td><td>Mute / unmute</td></tr><tr data-item><td>Shift + R</td><td>Record on a new track</td></tr><tr data-item><td>Select, Delete</td><td>Delete</td></tr><tr data-item><td>Ctrl + E</td><td>Zoom to the selection</td></tr><tr data-item><td>Ctrl + Shift + F</td><td>Fit the project to the window</td></tr></tbody></table></div></section><section class="panel"><h2>Remove noise</h2><ol><li>Select a part that contains only noise.</li><li>Effect → Noise Removal and Repair → Noise Reduction → Get Noise Profile.</li><li>Select all, open Noise Reduction again and press OK.</li></ol></section><section class="panel"><h2>Normalize</h2><ol><li>Select all.</li><li>Effect → Volume and Compression → Normalize.</li></ol><div class="scroll"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr data-item><td>Remove DC offset</td><td>On</td></tr><tr data-item><td>Normalize peak amplitude to</td><td>-1.0 dB</td></tr></tbody></table></div></section><section class="panel"><h2>Compression</h2><ol><li>Select all.</li><li>Effect → Volume and Compression → Compressor.</li><li>Apply make-up gain for 0 dB after compressing, if your version offers it.</li></ol><div class="scroll"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr data-item><td>Threshold</td><td>-7 dB</td></tr><tr data-item><td>Noise floor</td><td>-40 dB</td></tr><tr data-item><td>Ratio</td><td>3.5:1</td></tr><tr data-item><td>Attack time</td><td>0.10 s</td></tr><tr data-item><td>Release time</td><td>1.0 s</td></tr></tbody></table></div></section><section class="panel"><h2>Reverb</h2><ol><li>Select all.</li><li>Effect → Delay and Reverb → Reverb.</li></ol><div class="scroll"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr data-item><td>Room size</td><td>60%</td></tr><tr data-item><td>Pre-delay</td><td>10 ms</td></tr><tr data-item><td>Reverberance</td><td>50%</td></tr><tr data-item><td>Damping</td><td>40%</td></tr><tr data-item><td>Tone low</td><td>100%</td></tr><tr data-item><td>Tone high</td><td>100%</td></tr><tr data-item><td>Wet gain</td><td>-2 dB</td></tr><tr data-item><td>Dry gain</td><td>-1 dB</td></tr><tr data-item><td>Stereo width</td><td>100%</td></tr></tbody></table></div></section><section class="panel"><h2>Graphic EQ</h2><ol><li>Select all.</li><li>Effect → EQ and Filters → Graphic EQ.</li><li>Left side controls bass; right side controls treble.</li></ol></section><section class="panel"><h2>Filter Curve EQ</h2><ol><li>Select all.</li><li>Effect → EQ and Filters → Filter Curve EQ.</li><li>Set it as you like.</li></ol></section><section class="panel"><h2>Bass and Treble</h2><ol><li>Select all.</li><li>Effect → EQ and Filters → Bass and Treble.</li></ol><div class="scroll"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr data-item><td>Bass</td><td>0.0 dB</td></tr><tr data-item><td>Treble</td><td>10.0 dB</td></tr><tr data-item><td>Volume</td><td>0.0 dB</td></tr></tbody></table></div></section><section class="panel"><h2>Echo</h2><ol><li>Select all.</li><li>Effect → Delay and Reverb → Echo.</li></ol><div class="scroll"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr data-item><td>Delay time</td><td>1 s</td></tr><tr data-item><td>Decay factor</td><td>0.06</td></tr></tbody></table></div></section><p><b>Finally, export as WAV.</b></p><p><a class="btn btn-primary" href="work_on_audacity.html">Voice workflow →</a></p>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

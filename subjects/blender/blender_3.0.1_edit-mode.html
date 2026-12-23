@@ -1,62 +1,32 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 <head>
-    <title>Blender</title>
-<link rel="icon" href="images/html5.gif">
-<link rel="stylesheet" type="text/css" href="#">
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<style>
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
-body{
-    background-color: gray;
-    padding: 10px;
-}
-h1{
-    text-align: center;
-}
-p{
-    white-space: pre-wrap;
-}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blender edit mode · artificialWorld01</title>
+<meta name="description" content="Press Tab to enter edit mode (Blender 3.0.1).">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="../../images/star.png">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../script/menu.js" defer></script>
 </head>
 <body>
-
-<h1>Blender 3.0.1</h1>
-<h2>Edit mode: Tab</h2>
-<hr>
-
-<p>
-    Click and Drag: Select by rectangle.
-
-    Ctrl+Click: Select first to last point.
-
-    Shift+Click: Select one by one.
-
-    Alt+Click: Select all the loop.
-
-    Ctrl++(NumberPad): Select around.
-
-    Ctrl+L: Select all the faces.
-
-    Ctrl+I: Invert selection
-
-    Select, Y: Seperate
-
-    Select four Vertexs, F: Fill
-    Select two Edges, F: Fill
-
-    Extude: e
-
-    Insert: i
-    insert multiple: i, i.
-
-    23:02 / 39:30
-</p>
-    
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="../../index.html"><img src="../../images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="../../index.html">Home</a></li><li><a href="../../cheatsheets.html">Cheatsheets</a></li><li><a href="../englishSpoken/englishToHindi.html">English</a></li><li><a href="../date_calculator.html">Date Calculator</a></li><li><a href="../../sites.html">Useful Sites</a></li><li><a href="../../about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>Blender edit mode</h1><p>Press Tab to enter edit mode (Blender 3.0.1).</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Video, Audio &amp; 3D</h2><nav aria-label="Video, Audio &amp; 3D"><a href="blender.html">Blender</a><a href="blender_3.0.1.html">Blender basics</a><a href="blender_3.0.1_edit-mode.html" aria-current="page">Blender edit mode</a><a href="camera_settings.html">Blender camera</a><a href="video_editing_with_Blender.html">Video editing</a><a href="../Audacity.html">Audacity 3.2.1</a><a href="../work_on_audacity.html">Audacity voice workflow</a></nav><a class="all" href="../../cheatsheets.html">All topics →</a></aside><div class="content">
+<section class="panel"><h2>Selecting</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Click and drag</td><td>Box select</td></tr><tr data-item><td>Ctrl + Click</td><td>Select the path from the first point to the last</td></tr><tr data-item><td>Shift + Click</td><td>Select one by one</td></tr><tr data-item><td>Alt + Click</td><td>Select a whole loop</td></tr><tr data-item><td>Ctrl + Numpad +</td><td>Grow the selection</td></tr><tr data-item><td>L, or Ctrl + L</td><td>Select linked geometry</td></tr><tr data-item><td>Ctrl + I</td><td>Invert the selection</td></tr></tbody></table></div></section><section class="panel"><h2>Modelling</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Select, Y</td><td>Separate (split)</td></tr><tr data-item><td>Select 4 vertices, F</td><td>Fill</td></tr><tr data-item><td>Select 2 edges, F</td><td>Fill</td></tr><tr data-item><td>E</td><td>Extrude</td></tr><tr data-item><td>I</td><td>Inset</td></tr><tr data-item><td>I, I</td><td>Inset individual faces</td></tr></tbody></table></div></section>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

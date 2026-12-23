@@ -1,34 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="images/star.png">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <script src="script/menu.js" defer></script>
-    <title>Home</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · artificialWorld01</title>
+<meta name="description" content="Simple, easy-to-follow learning: spoken English, cheatsheets, a date calculator and more.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="images/star.png">
+<link rel="stylesheet" href="style.css">
+<script src="script/menu.js" defer></script>
 </head>
 <body>
-
-    <div class="nav">
-        <img src="images/star.png" alt="artificialWorld01">
-        <div class="menuRight">
-        <span onClick="myFunc()">&#9776;</span>
-        <ul id="menu">
-            <li><a href="subjects/date_calculator.html">DATE CALCULATOR</a></li>
-            <li><a href="subjects/englishSpoken/englishToHindi.html">ENGLISH SPOKEN</a></li>
-            <li><a href="sites.html" target="_blank">SITES</a></li>
-            <li><a href="cheatsheets.html">CHEATSHEETS</a></li>
-            <li><a href="#" target="_blank">BLOG</a></li>
-            <li><a href="about.html">ABOUT</a></li>
-            <li><a href="subjects/counter.html">CONTACT</a></li>
-        </ul>
-        </div>
-    </div>
-    <div class="main">
-        This Website is only for education purpose, we share here every thing that we know about, but you should must have some knowledge about every topic you find here.
-        Our job is to make every thing simple.
-    </div>
-    
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="index.html"><img src="images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="cheatsheets.html">Cheatsheets</a></li><li><a href="subjects/englishSpoken/englishToHindi.html">English</a></li><li><a href="subjects/date_calculator.html">Date Calculator</a></li><li><a href="sites.html">Useful Sites</a></li><li><a href="about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<section class="hero"><div class="mesh" aria-hidden="true"></div><div class="hero-grid">
+<div class="hero-copy">
+<p class="eyebrow reveal">&#10022; Learn &middot; Practise &middot; Grow</p>
+<h1 class="reveal">Learn <span class="rotator" id="rotator" data-words="dates,English,coding,electrics">dates</span><br>the <span class="gradient-text">simple</span> way.</h1>
+<p class="lead reveal">This website is for educational purposes. We share everything we know here. Some basic knowledge of each topic will help you, and our job is to make everything simple.</p>
+<div class="hero-cta reveal"><a class="btn btn-primary" href="#explore">Start exploring</a><a class="btn btn-ghost" href="cheatsheets.html">View cheatsheets</a></div>
+</div>
+<aside class="glass clock reveal" aria-label="Current date and time">
+<p class="clock-label">Right now</p><p class="clock-time" id="clockTime">--:--:--</p><p class="clock-date" id="clockDate">&nbsp;</p>
+<div class="clock-meta"><div><span id="clockDay">--</span><small>Day of year</small></div><div><span id="clockWeek">--</span><small>Week</small></div><div><span id="clockLeft">--</span><small>Days left</small></div></div>
+<a class="clock-link" href="subjects/date_calculator.html">Open date calculator &rarr;</a></aside>
+</div></section>
+<section class="section" id="explore" aria-labelledby="explore-title">
+<div class="section-head reveal"><h2 id="explore-title">Explore</h2><p>Pick a section and start learning.</p>
+<label class="search"><span class="sr-only">Search sections</span><span class="search-icon" aria-hidden="true">&#128269;</span><input id="filter" type="search" placeholder="Search, e.g. SQLite or Blender" autocomplete="off"><kbd aria-hidden="true">/</kbd></label></div>
+<div class="bento"><a class="card card-wide reveal" data-item href="subjects/englishSpoken/englishToHindi.html" data-tags="english spoken hindi speaking language"><span class="card-icon" aria-hidden="true">&#128483;</span><h3>Spoken English</h3><p>Practise everyday English sentences with Hindi meanings, so every line makes sense.</p><span class="card-link">Start learning <i>&rarr;</i></span></a><a class="card reveal" data-item href="subjects/date_calculator.html" data-tags="date days difference age"><span class="card-icon" aria-hidden="true">&#128197;</span><h3>Date Calculator</h3><p>Find the difference between dates, add days or work out an age.</p><span class="card-link">Open <i>&rarr;</i></span></a><a class="card reveal" data-item href="cheatsheets.html" data-tags="python html tags starter code html file paths javascript topics sqlite mysql linux terminal windows alternatives linux app shortcuts abbreviations ohm&#x27;s law fire alarm systems fire alarm q&amp;a batteries va and watt blender blender basics blender edit mode blender camera video editing audacity 3.2.1 audacity voice workflow gold purity english to hindi spoken english speaking practice date calculator countdown"><span class="card-icon" aria-hidden="true">&#128221;</span><h3>Cheatsheets</h3><p>Short, clear references on coding, Linux, electrical work and more.</p><span class="card-link">Open <i>&rarr;</i></span></a><a class="card reveal" data-item href="sites.html" data-tags="sites links voter pan aadhaar"><span class="card-icon" aria-hidden="true">&#127760;</span><h3>Useful Sites</h3><p>Official websites for voter, PAN and Aadhaar services.</p><span class="card-link">Open <i>&rarr;</i></span></a><a class="card reveal" data-item href="about.html" data-tags="about abdul"><span class="card-icon" aria-hidden="true">&#9733;</span><h3>About</h3><p>Meet the person behind this website.</p><span class="card-link">Open <i>&rarr;</i></span></a><a class="card reveal" data-item href="subjects/counter.html" data-tags="countdown timer"><span class="card-icon" aria-hidden="true">&#9203;</span><h3>Countdown</h3><p>Count down to any date you choose.</p><span class="card-link">Open <i>&rarr;</i></span></a></div><p class="no-results" id="none" hidden>Nothing matches that search. Try another word.</p></section>
+<section class="section principles" aria-labelledby="why-title"><div class="section-head reveal"><h2 id="why-title">Built to keep things easy</h2></div><div class="trio"><div class="principle reveal"><span class="num">01</span><h3>Simple</h3><p>Every topic is explained in plain, everyday language.</p></div><div class="principle reveal"><span class="num">02</span><h3>Short</h3><p>Clear, to-the-point pages you can read in minutes.</p></div><div class="principle reveal"><span class="num">03</span><h3>Everywhere</h3><p>Works on your phone, tablet and computer.</p></div></div></section>
+<section class="section cta-wrap"><div class="cta reveal"><h2>Ready to practise?</h2><p>Read a few English sentences today.</p><a class="btn btn-light" href="subjects/englishSpoken/englishToHindi.html">Start now</a></div></section>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

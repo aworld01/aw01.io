@@ -3,30 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Date Widget</title>
+<title>Date Calculator · artificialWorld01</title>
+<link rel="icon" href="../images/star.png">
 <style>
   :root{
     color-scheme: dark;
-    --bg:#0b0f17;
-    --panel:#141a26;
-    --card:#1b2231;
+    --bg:#0b0d1a;
+    --panel:#14172b;
+    --card:#1b1f38;
     --card2:#212a3c;
     --text:#e9eefb;
     --muted:#8b97ad;
     --border:#28324a;
-    --accent:#5b8cff;
+    --accent:#7c6cff;
     --shadow:0 24px 60px rgba(0,0,0,.55);
   }
   [data-theme="light"]{
     color-scheme: light;
-    --bg:#eef2f9;
+    --bg:#f5f6fc;
     --panel:#ffffff;
     --card:#f4f7fc;
     --card2:#e9eff9;
     --text:#152036;
     --muted:#5d6b85;
     --border:#dbe3f0;
-    --accent:#2f6bff;
+    --accent:#5b4bff;
     --shadow:0 20px 45px rgba(30,50,90,.16);
   }
 
@@ -41,7 +42,7 @@
     font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     color:var(--text);
     background:
-      radial-gradient(900px 500px at 50% -10%, rgba(91,140,255,.18), transparent 62%),
+      radial-gradient(900px 500px at 50% -10%, rgba(124,108,255,.18), transparent 62%),
       var(--bg);
     transition: background .25s ease, color .25s ease;
     -webkit-font-smoothing: antialiased;
@@ -94,7 +95,7 @@
   .tab:hover{ color:var(--text); background:var(--card); }
   .tab.active{
     color:#fff; background:var(--accent);
-    box-shadow:0 4px 14px rgba(91,140,255,.35);
+    box-shadow:0 4px 14px rgba(124,108,255,.35);
   }
 
   /* ---------- panels ---------- */
@@ -123,7 +124,7 @@
   }
   input:focus, select:focus{
     border-color:var(--accent);
-    box-shadow:0 0 0 3px rgba(91,140,255,.18);
+    box-shadow:0 0 0 3px rgba(124,108,255,.18);
     background:var(--card2);
   }
 
@@ -133,7 +134,7 @@
     padding:12px 13px;
     border:1px solid var(--border);
     border-radius:13px;
-    background:linear-gradient(180deg, rgba(91,140,255,.13), rgba(91,140,255,.03));
+    background:linear-gradient(180deg, rgba(124,108,255,.13), rgba(124,108,255,.03));
   }
   .big{
     font-size:30px; font-weight:750; letter-spacing:-.8px; line-height:1.1;
@@ -173,9 +174,13 @@
     font-size:10.5px; color:var(--muted);
     border-top:1px solid var(--border);
   }
+  .home{position:fixed;top:10px;left:10px;color:var(--text);text-decoration:none;background:var(--panel);border:1px solid var(--border);border-radius:9px;padding:7px 12px;font-size:13px}
+  body{padding-top:56px;grid-template-columns:minmax(0,1fr);justify-items:center}
+  input,select{min-width:0}
 </style>
 </head>
 <body>
+<a class="home" href="../index.html">← Home</a>
 
 <div class="widget">
   <header>
@@ -493,6 +498,7 @@
   $("#themeBtn").addEventListener("click", () => {
     state.theme = state.theme === "dark" ? "light" : "dark";
     applyTheme(); save();
+    try { localStorage.setItem('theme', state.theme); } catch {}
   });
 
   document.querySelectorAll(".tab").forEach(btn => {
@@ -527,6 +533,7 @@
   /* ============================================================
      BOOT
      ============================================================ */
+  try { state.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch {}
   applyTheme();
 
   // restore active tab visual state

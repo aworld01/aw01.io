@@ -1,77 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>filePath</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML file paths · artificialWorld01</title>
+<meta name="description" content="A file path describes the location of a file in a website’s folder structure.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="../images/star.png">
+<link rel="stylesheet" href="../style.css">
+<script src="../script/menu.js" defer></script>
 </head>
 <body>
-    <p>A file path descripbes the location of a file in a web site's folder structure.</p>
-    <p>File paths are used when linking to external file, like: </p>
-    <pre>
-        1: Web pages
-        2: Images
-        3: Style sheets
-        4: javaScripts
-    </pre>
-
-    <h2>Absolute File Paths</h2>
-    <p>An absolute file path is the full URL to a file:</p>
-    <pre>
-        img src="https://www.w3schools.com/images/picture.jpg" alt="Mountain"
-    </pre>
-<hr>
-
-    <h2>Relative File Paths</h2>
-    <p>A relative file path points to a file relative to the current page.</p>
-    <p>In the following example, the file path points to a file in the images folder located at the root of the current web:</p>
-    <pre>
-        img src="/images/picture.jpg" alt="Mountain"
-    </pre>
-<hr>
-
-    <p>In the following example, the file path points to a file in the images folder located in the current folder:</p>
-    <pre>
-        img src="images/picture.jpg" alt="Mountain"
-    </pre>
-<hr>
-
-<p>In the following example, the file path points to a file in the images folder located in the folder one level up from the current folder:</p>
-<pre>
-    img src="../images/picture.jpg" alt="Mountain"
-</pre>
-<hr>
-
-<h2>Best Practice</h2>
-<p>It's best practice to use relative file paths (if pssible).</p>
-<p>When using relative file paths, your web pages will not be bound to your current base URL. All links wll work on your own computer (localhost) as well as on your current public domain and your future public domains.
-</p>
-<hr>
-
-<table border="1px">
-    <tr>
-        <th>Path</th>
-        <th>Description</th>
-    </tr>
-    <tr>
-        <td>img src="picture.jpg"</td>
-        <td>The 'picture.jpg' file is located in the same folder as the currrent page.</td>
-    </tr>
-    <tr>
-        <td>img src="images/picture.jpg"</td>
-        <td>The 'picture.jpg' file is located in the images folder in the currrent page.</td>
-    </tr>
-    <tr>
-        <td>img src="/images/picture.jpg"</td>
-        <td>The 'picture.jpg' file is located in the images folder at the root of the currrent web.</td>
-    </tr>
-    <tr>
-        <td>img src="../picture.jpg"</td>
-        <td>The 'picture.jpg' file is located in the folder one level up from the current folder.</td>
-    </tr>
-</table>
-
-
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="../index.html"><img src="../images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="../index.html">Home</a></li><li><a href="../cheatsheets.html">Cheatsheets</a></li><li><a href="englishSpoken/englishToHindi.html">English</a></li><li><a href="date_calculator.html">Date Calculator</a></li><li><a href="../sites.html">Useful Sites</a></li><li><a href="../about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>HTML file paths</h1><p>A file path describes the location of a file in a website’s folder structure.</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Programming &amp; Web</h2><nav aria-label="Programming &amp; Web"><a href="python/index_python.html">Python</a><a href="cheatsheet_with_Prism/html.html">HTML tags</a><a href="cheatsheet_with_Prism/css.html">Starter code</a><a href="HTML_file_path.html" aria-current="page">HTML file paths</a><a href="../js_topics.html">JavaScript topics</a></nav><a class="all" href="../cheatsheets.html">All topics →</a></aside><div class="content">
+<section class="panel"><h2>Where file paths are used</h2><p>They link to external files such as:</p><ul><li>Web pages</li><li>Images</li><li>Style sheets</li><li>JavaScript files</li></ul></section><section class="panel"><h2>Absolute paths</h2><p>An absolute file path is the full URL of a file.</p><pre><code>&lt;img src="https://www.w3schools.com/images/picture.jpg" alt="Mountain"&gt;</code></pre></section><section class="panel"><h2>Relative paths</h2><p>A relative file path points to a file relative to the current page.</p><div class="scroll"><table><thead><tr><th>Path</th><th>Where the file is</th></tr></thead><tbody><tr data-item><td>img src="picture.jpg"</td><td>In the same folder as the current page.</td></tr><tr data-item><td>img src="images/picture.jpg"</td><td>In the images folder inside the current folder.</td></tr><tr data-item><td>img src="/images/picture.jpg"</td><td>In the images folder at the root of the website.</td></tr><tr data-item><td>img src="../picture.jpg"</td><td>In the folder one level up from the current folder.</td></tr></tbody></table></div></section><section class="panel"><h2>Best practice</h2><p>Use relative file paths where possible. Your pages will not depend on the current base URL, so links keep working on your own computer and on your present and future domains.</p></section>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

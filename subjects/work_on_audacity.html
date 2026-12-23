@@ -1,64 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>work_on_audacity</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audacity voice workflow · artificialWorld01</title>
+<meta name="description" content="Clean up a recording, step by step.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="../images/star.png">
+<link rel="stylesheet" href="../style.css">
+<script src="../script/menu.js" defer></script>
 </head>
 <body>
-
-    <h1>Audacity 3.2.1</h1>
-    <pre>
-        <b>Duble Click</b>: Select Full Track
-        <b>Home</b>: Goto start
-        <b>P</b>: Pause/Play
-        <b>R</b>: Record
-        <b>Spacebar</b>: Play/Stop
-        <b>Ctrl+1</b>: ZoomIn
-        <b>Ctrl+3</b>: ZoomOut
-        <b>Ctrl+X</b>: Cut
-        <b>Ctrl+C</b>: Copy
-        <b>Ctrl+V</b>: Paste
-        <b>Ctrl+I</b>: Split Clip
-        <b>Ctrl+L</b>: Silence audio selection
-        <b>Ctrl+Z</b>: Undo
-        <b>Ctrl+Shift+Z</b>: Redo
-        <b>Ctrl+O</b>: Import Audio
-        <b>Ctrl+Shift+I</b>: Import Audio in new path
-        <b>Shift+U</b>: Mute/Unmute
-        <b>Shift+R</b>: Record New Track
-        <b>Select, Delete</b>: Delete
-        <b>Fit selection to width</b>: Ctrl+E
-        <b>Fit Project to width</b>: Ctrl+F
-
-        <h2>Remove Noise</h2>
-        1: Select some noisy part
-        2: Goto: /Effect/Noise Removal and Repair/Noise Reduction/Get Noise Profile
-        3: Select All, /Effect/Noise Removal and Repair/Noise Reduction/OK
-
-        <h2>Filter Curve EQ</h2>
-        1: Select All
-        2: Goto: /Effect/EQ and Filters/Filter Curve EQ/Presets & settings/Factory Presets/Bass Boost/Apply
-        3: Goto: /Effect/EQ and Filters/Filter Curve EQ/Presets & settings/Factory Presets/Treble Boost/Apply
-
-        <h2>Compression</h2>
-        1: Select All
-        2: Goto: /Effect/Volume and Compression/Compressor/:-
-            Threshold: -12 dB;
-            Noise Floor: -40 dB;
-            Ratio: 2:1;
-            Attack Time: 0.20 secs;
-            Release Time: 1.0 secs;
-            Make-up gain for 0 dB after compressing
-        
-        <h2>Normalize</h2>
-        1: Select All
-        2: Goto: /Effect/Volume and Compression/Normalize/:-
-            Remove DC offset [center on 0.0 vertically];
-            Normalize peak amplitude to: -1.0 dB;
-    </pre>
-    <a href="Audacity.html">Audacity</a>
-    
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="../index.html"><img src="../images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="../index.html">Home</a></li><li><a href="../cheatsheets.html">Cheatsheets</a></li><li><a href="englishSpoken/englishToHindi.html">English</a></li><li><a href="date_calculator.html">Date Calculator</a></li><li><a href="../sites.html">Useful Sites</a></li><li><a href="../about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>Audacity voice workflow</h1><p>Clean up a recording, step by step.</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Video, Audio &amp; 3D</h2><nav aria-label="Video, Audio &amp; 3D"><a href="blender/blender.html">Blender</a><a href="blender/blender_3.0.1.html">Blender basics</a><a href="blender/blender_3.0.1_edit-mode.html">Blender edit mode</a><a href="blender/camera_settings.html">Blender camera</a><a href="blender/video_editing_with_Blender.html">Video editing</a><a href="Audacity.html">Audacity 3.2.1</a><a href="work_on_audacity.html" aria-current="page">Audacity voice workflow</a></nav><a class="all" href="../cheatsheets.html">All topics →</a></aside><div class="content">
+<section class="panel"><h2>Remove noise</h2><ol><li>Select a part that contains only noise.</li><li>Effect → Noise Removal and Repair → Noise Reduction → Get Noise Profile.</li><li>Select all, open Noise Reduction again and press OK.</li></ol></section><section class="panel"><h2>Boost bass and treble</h2><ol><li>Select all.</li><li>Effect → EQ and Filters → Filter Curve EQ → Presets &amp; settings → Factory Presets → Bass Boost → Apply.</li><li>Repeat with Treble Boost → Apply.</li></ol></section><section class="panel"><h2>Compression</h2><ol><li>Select all.</li><li>Effect → Volume and Compression → Compressor.</li><li>Apply make-up gain for 0 dB after compressing, if your version offers it.</li></ol><div class="scroll"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr data-item><td>Threshold</td><td>-12 dB</td></tr><tr data-item><td>Noise floor</td><td>-40 dB</td></tr><tr data-item><td>Ratio</td><td>2:1</td></tr><tr data-item><td>Attack time</td><td>0.20 s</td></tr><tr data-item><td>Release time</td><td>1.0 s</td></tr></tbody></table></div></section><section class="panel"><h2>Normalize</h2><ol><li>Select all.</li><li>Effect → Volume and Compression → Normalize.</li></ol><div class="scroll"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr data-item><td>Remove DC offset</td><td>On</td></tr><tr data-item><td>Normalize peak amplitude to</td><td>-1.0 dB</td></tr></tbody></table></div></section><p><a class="btn btn-primary" href="Audacity.html">← Shortcuts and effects</a></p>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

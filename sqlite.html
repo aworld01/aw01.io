@@ -1,132 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="images/star.png">
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" type="text/css" href="css/media.css">
-    <script src="script/menu.js" defer></script>
-    <title>SQLite</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQLite · artificialWorld01</title>
+<meta name="description" content="Data types, shell commands and queries.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="images/star.png">
+<link rel="stylesheet" href="style.css">
+<script src="script/menu.js" defer></script>
 </head>
 <body>
-    <div class="wrapper">
-        <div class="left items">
-            <a href="mysql.html">MySQL</a><br>
-            <a href="terminalCommnads.html">terminalCommnads</a><br>
-        </div>
-
-        <div class="right">
-<pre>
-    Datatype:-
-    NULL = None
-    INTEGER = Integer
-    REAL = Float
-    TEXT = String
-    BLOB = Image, mp3
-</pre> 
-            <h1>Commands</h1>
-            <dl>
-                <dt>sqllite3 test.db</dt>
-                <dd>to select database or create a new one if not exist and select.</dd>
-
-                <dt>sqlite3</dt>
-                <dd>to lunch sqlite</dd>
-
-                <h3>Note: No need semi-colon with dot commands</h3>
-
-                <dt>.open myDatabase.db</dt>
-                <dd>to open database or create if not exist.</dd>
-
-                <dt>.shell ls</dt>
-                <dd>to check database file.</dd>
-
-                <dt>.database</dt>
-                <dd>to check selected databse.</dd>
-
-                <dt>.table</dt>
-                <dd>to check list of tables.</dd>
-
-                <dt>.schema</dt>
-                <dd>to check all available table structure.</dd>
-
-                <dt>.schema Product</dt>
-                <dd>to check desired table structure.</dd>
-
-                <dt>.shell clear</dt>
-                <dd>to clear the sqlite console.</dd>
-
-                <dt>.exit</dt>
-                <dd>to exit from sqlite console</dd>
-
-                <dt>.quit</dt>
-                <dd>to exit from sqlite console.</dd>
-
-                <dt>CTRL+D</dt>
-                <dd>to exit from sqlite console.</dd>
-            </dl>
-            <hr>
-            <h1>Queries</h1>
-            <dl>
-                <dt>CREATE TABLE Product(Id INTEGER PRIMARY KEY AUTOINCREMENT, Name TEXT NOT NULL, Price REAL, Quantity INTEGER);</dt>
-                <dd>to create a table.</dd>
-
-                <dt>INSERT INTO Product(Name, Price, Quantity) VALUES('AutoCAD', 200, 20);</dt>
-                <dd>to insert data.</dd>
-
-                <dt>INSERT INTO Product VALUES('AutoCAD', 200, 20);</dt>
-                <dd>to insert data by structure.</dd>
-
-                <dt>SELECT * FROM Product;</dt>
-                <dd>to reterive all records.</dd>
-
-                <dt>SELECT Name FROM Product;</dt>
-                <dd>to select Name column only.</dd>
-
-                <dt>SELECT Name, Quantity FROM Product;</dt>
-                <dd>to select multiple columns record.</dd>
-
-                <dt>SELECT hin FROM dict WHERE eng = "apple";</dt>
-                <dd>to search a specific data.</dd>
-
-                <dt>SELECT LOWER(eng) FROM dict;</dt>
-                <dd>to get result in lowercase.</dd>
-
-                <dt>SELECT UPPER(eng) FROM dict;</dt>
-                <dd>to get result in uppercase.</dd>
-
-                <dt>UPDATE dict SET verbs = "yes";</dt>
-                <dd>to update full verbs columns</dd>
-
-                <dt>UPDATE Product SET Name = "Photoshop" WHERE Name = "MS Office";</dt>
-                <dd>to update record.</dd>
-
-                <dt>UPDATE dict SET eng = "come", hin = "aana"  WHERE verbs = "yes";</dt>
-                <dd>to update multiple records</dd>
-
-                <dt>DELETE FROM Product WHERE Id = 1;</dt>
-                <dd>to delete record.</dd>
-
-                <dt>ALTER TABLE trans RENAME TO translation;</dt>
-                <dd>to change table name.</dd>
-
-                <dt>ALTER TABLE dict ADD COLUMN verbs TEXT;</dt>
-                <dd>to add column.</dd>
-
-                <dt>ALTER TABLE dict DROP COLUMN verbs;</dt>
-                <dd>to delete column.</dd>
-
-                <dt>DROP TABLE Product;</dt>
-                <dd>to delete the table.</dd>
-
-                <h3>export data into csv</h3>
-                <dt>.header on</dt>
-                <dt>.mode csv</dt>
-                <dt>.once data.csv (c:/Users/Abdul/Desktop/data.csv)</dt>
-                <dt>select * from dict;</dt>
-            </dl>
-        </div>
-    </div>
-    
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="index.html"><img src="images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="index.html">Home</a></li><li><a href="cheatsheets.html">Cheatsheets</a></li><li><a href="subjects/englishSpoken/englishToHindi.html">English</a></li><li><a href="subjects/date_calculator.html">Date Calculator</a></li><li><a href="sites.html">Useful Sites</a></li><li><a href="about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>SQLite</h1><p>Data types, shell commands and queries.</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Database &amp; Linux</h2><nav aria-label="Database &amp; Linux"><a href="sqlite.html" aria-current="page">SQLite</a><a href="mysql.html">MySQL</a><a href="terminalCommnads.html">Linux terminal</a><a href="subjects/linux/alternatives_of_Windows_for_Linux.html">Windows alternatives</a><a href="subjects/linux/desktop_environments_for_applications.html">Linux app shortcuts</a></nav><a class="all" href="cheatsheets.html">All topics →</a></aside><div class="content">
+<input class="find" type="search" id="filter" placeholder="Search commands" aria-label="Search commands"><p id="none" hidden>No matches.</p><section class="panel"><h2>Data types</h2><div class="scroll"><table><thead><tr><th>SQLite</th><th>Meaning</th></tr></thead><tbody><tr data-item><td>NULL</td><td>Empty value (None in Python)</td></tr><tr data-item><td>INTEGER</td><td>Whole number</td></tr><tr data-item><td>REAL</td><td>Decimal number (float)</td></tr><tr data-item><td>TEXT</td><td>String</td></tr><tr data-item><td>BLOB</td><td>Binary data such as images or MP3 files</td></tr></tbody></table></div></section><section class="panel"><h2>Commands</h2><p class="note ">Dot commands do not need a semicolon.</p><div class="cmds"><div class="cmd" data-item><code>sqlite3 test.db</code><p>Open a database, creating it if it does not exist.</p></div><div class="cmd" data-item><code>sqlite3</code><p>Launch SQLite.</p></div><div class="cmd" data-item><code>.open myDatabase.db</code><p>Open a database, creating it if it does not exist.</p></div><div class="cmd" data-item><code>.shell ls</code><p>List files, to check for the database file.</p></div><div class="cmd" data-item><code>.databases</code><p>Show the open database.</p></div><div class="cmd" data-item><code>.tables</code><p>List the tables.</p></div><div class="cmd" data-item><code>.schema</code><p>Show the structure of all tables.</p></div><div class="cmd" data-item><code>.schema Product</code><p>Show the structure of one table.</p></div><div class="cmd" data-item><code>.shell clear</code><p>Clear the console.</p></div><div class="cmd" data-item><code>.exit</code><p>Exit the SQLite console.</p></div><div class="cmd" data-item><code>.quit</code><p>Exit the SQLite console.</p></div><div class="cmd" data-item><code>Ctrl+D</code><p>Exit the SQLite console.</p></div></div></section><section class="panel"><h2>Queries</h2><div class="cmds"><div class="cmd" data-item><code>CREATE TABLE Product(Id INTEGER PRIMARY KEY AUTOINCREMENT, Name TEXT NOT NULL, Price REAL, Quantity INTEGER);</code><p>Create a table.</p></div><div class="cmd" data-item><code>INSERT INTO Product(Name, Price, Quantity) VALUES('AutoCAD', 200, 20);</code><p>Insert a row.</p></div><div class="cmd" data-item><code>INSERT INTO Product VALUES(NULL, 'AutoCAD', 200, 20);</code><p>Insert a row in table order (NULL fills the automatic Id).</p></div><div class="cmd" data-item><code>SELECT * FROM Product;</code><p>Retrieve all records.</p></div><div class="cmd" data-item><code>SELECT Name FROM Product;</code><p>Select the Name column only.</p></div><div class="cmd" data-item><code>SELECT Name, Quantity FROM Product;</code><p>Select several columns.</p></div><div class="cmd" data-item><code>SELECT hin FROM dict WHERE eng = 'apple';</code><p>Search for specific data.</p></div><div class="cmd" data-item><code>SELECT LOWER(eng) FROM dict;</code><p>Show results in lowercase.</p></div><div class="cmd" data-item><code>SELECT UPPER(eng) FROM dict;</code><p>Show results in uppercase.</p></div><div class="cmd danger" data-item><code>UPDATE dict SET verbs = 'yes';</code><p>Update the verbs column in every row.</p></div><div class="cmd danger" data-item><code>UPDATE Product SET Name = 'Photoshop' WHERE Name = 'MS Office';</code><p>Update a record.</p></div><div class="cmd danger" data-item><code>UPDATE dict SET eng = 'come', hin = 'aana' WHERE verbs = 'yes';</code><p>Update several columns in matching rows.</p></div><div class="cmd danger" data-item><code>DELETE FROM Product WHERE Id = 1;</code><p>Delete a record.</p></div><div class="cmd" data-item><code>ALTER TABLE trans RENAME TO translation;</code><p>Rename a table.</p></div><div class="cmd" data-item><code>ALTER TABLE dict ADD COLUMN verbs TEXT;</code><p>Add a column.</p></div><div class="cmd danger" data-item><code>ALTER TABLE dict DROP COLUMN verbs;</code><p>Delete a column.</p></div><div class="cmd danger" data-item><code>DROP TABLE Product;</code><p>Delete a table.</p></div></div></section><section class="panel"><h2>Export data to CSV</h2><pre><code>.headers on
+.mode csv
+.once data.csv
+SELECT * FROM dict;</code></pre><p>You can also give a full path, for example <code>.once C:/Users/Abdul/Desktop/data.csv</code>.</p></section>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

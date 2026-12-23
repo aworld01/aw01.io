@@ -1,46 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="icon" href="images/star.png">
-        <link rel="stylesheet" type="text/css" href="style.css">
-        <link rel="stylesheet" type="text/css" href="css/media.css">
-        <script src="script/menu.js" defer></script>
-        <title>About</title>
-    </head>
-    <body>
-
-        <div class="nav">
-            <a href="index.html">
-            <img src="images/star.png" alt="artificialWorld01">
-            </a>
-            <div class="menuRight">
-            <span onClick="myFunc()">&#9776;</span>
-            <ul id="menu">
-                <li><a href="sites.html" target="_blank">SITES</a></li>
-                <li><a href="#">CHEATSHEES</a></li>
-                <li><a href="#" target="_blank">BLOG</a></li>
-                <li><a href="#" target="_blank">CONTACT</a></li>
-            </ul>
-            </div>
-        </div>
-        <div class="me">
-            <div class="left">
-                <img src="images/pro_pic.jpg" alt="It's me">
-            </div>
-            <div class="right">
-                <p class="about">
-                <span class="head">Name:</span> Abdul Zoha<br>
-                <span class="head">DOB:</span> 10/02/1989<br>
-                <span class="head">Height:</span> 63 inch<br>
-                <span class="head">Blood group:</span> O+<br>
-                <span class="head">Education:</span> X<br>
-                <span class="head">Languages:</span> Bhojpuri, Hindi, English, Urdu<br>
-                <span class="head">Programming languages:</span> Python3, HTML, CSS, javaScript<br>
-                </p>
-            </div>   
-        </div>
-        <script src="script/menu.js"></script>
-    </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About me · artificialWorld01</title>
+<meta name="description" content="Who runs this website.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="images/star.png">
+<link rel="stylesheet" href="style.css">
+<script src="script/menu.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="index.html"><img src="images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="index.html">Home</a></li><li><a href="cheatsheets.html">Cheatsheets</a></li><li><a href="subjects/englishSpoken/englishToHindi.html">English</a></li><li><a href="subjects/date_calculator.html">Date Calculator</a></li><li><a href="sites.html">Useful Sites</a></li><li><a href="about.html" aria-current="page">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>About me</h1><p>Who runs this website.</p></div></div>
+<div class="shell"><div class="content">
+<div class="profile"><img src="images/pro_pic.jpg" alt="Portrait of Abdul Zoha"><dl class="facts"><dt>Name</dt><dd>Abdul Zoha</dd><dt>Date of birth</dt><dd>10/02/1989</dd><dt>Height</dt><dd>63 inches</dd><dt>Blood group</dt><dd>O+</dd><dt>Education</dt><dd>Class X</dd><dt>Languages</dt><dd>Bhojpuri, Hindi, English, Urdu</dd><dt>Programming languages</dt><dd>Python 3, HTML, CSS, JavaScript</dd></dl></div>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
+</body>
 </html>

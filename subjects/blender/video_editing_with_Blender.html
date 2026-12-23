@@ -1,104 +1,32 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 <head>
-    <link rel="icon" href="images/html5.gif">
-    <link rel="stylesheet" type="text/css" href="#">
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <style>
-        *{
-            padding: 0;
-            margin: 0;
-            box-sizing: border-box;
-        }
-        body{
-            background-color: gray;
-            padding: 10px;
-        }
-        h1{
-            text-align: center;
-        }
-        p{
-            white-space: pre-wrap;
-        }
-    </style>
-    <title>Blender</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video editing with Blender · artificialWorld01</title>
+<meta name="description" content="Blender 3.0 video sequencer.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="../../images/star.png">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../script/menu.js" defer></script>
 </head>
-<p>
-
-<h1>Blender 3.0.0</h1>
-<p>
-    <b>Spacebar:</b> Play/Pause<br>
-</p>
-
-<h2>TIMELINE</h2>
-<p>
-    <b>k</b>: Cut<br>
-    <b>x / Delete</b>: Delete<br>
-    <b>Ctrl+Z</b>: Undo.<br>
-    <b>Home</b>: Fit video footage on timeline.<br>
-    <b>Ctrl+End</b>: set frame limit.<br>
-    <b>Ctrl+Scroll down</b>: Move timeline from Right to Left.<br>
-    <b>Ctrl+Scroll up</b>: Move timeline from Left to Right.<br>
-    <b>Shift+Scroll down</b>: Move timeline from Down to Up.<br>
-    <b>Shift+Scroll up</b>: Move timeline from Up to Down.<br>
-    <b>select videos+hold Left click and move anywhere</b>: Move freely.<br>
-    <b>select Strip, H</b>: Mute Strips.<br>
-    <b>select Strip, Alt+H</b>: Unmute Strips.<br>
-    <b>select Strip, Ctrl+H</b>: Lock Strips.<br>
-    <b>select Strip, Ctrl+Alt+H</b>: Unlock Strips.<br>
-    <b>select first Strip, Backspace</b>: Remove gaps.<br>
-</p>
-
-<h2>PLAYHEAD</h2>
-<p>
-    <b>pg up</b>: Move playhead at the end of video footage.<br>
-    <b>pg dn</b>: Move playhead at the first of video footage.<br>
-    <b>Alt+pg up</b>: Move right and goto center at video footage.<br>
-    <b>Alt+pg down</b>: Move left and goto center at video footage.<br>
-    <b>Shift+Left Arrow</b>: Move playhead at first frame.<br>
-    <b>Shift+Right Arrow</b>: Move playhead at last frame.<br>
-    <b>Select videos, Shift+S</b>: Set video at first frame.<br>
-</p>
-<hr>
-
-<h2>Topics</h2>
-<p>
-    Import files
-    Proxy setup
-    Split & Cut
-    Fadein & Fadeout
-    Transition Effects
-    Split Screen
-    Adding Text
-    Slow Motion
-    Key Framing
-    <b>Render Image</b>: F12;
-    <b>Render Animation</b>: Ctrl+F12;
-</p>
-<hr>
-
-<h2>Output Properties</h2>
-<p>
-    <b>Format:-</b>
-        <b>Resolution:-</b>
-            <b>X</b>: 1920 / 1280;
-            <b>Y</b>: 1080 / 720;
-        <b>Frame Rate</b>: 30 fps;
-    <b>Output</b>:-
-        <b>/home/neo/Desktop/;</b>
-        <b>File Format</b>: FFmpeg Video;
-
-        <b>Encoding:-</b>
-            <b>Container:</b>: MPEG-4;
-            <b>Video:-</b>
-                <b>Video Codec</b>: H.264;
-                <b>Output Quality</b>: Perceptually Lossless;
-                <b>Encoding Speed</b>: Realtime;
-            <b>Audio:-</b>
-                <b>Audio Codec</b>: AAC;
-                <b>Sample Rate</b>: 44100 Hz
-                <b>Bitrate</b>: 128 kbits/sec;
-</p>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="../../index.html"><img src="../../images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="../../index.html">Home</a></li><li><a href="../../cheatsheets.html">Cheatsheets</a></li><li><a href="../englishSpoken/englishToHindi.html">English</a></li><li><a href="../date_calculator.html">Date Calculator</a></li><li><a href="../../sites.html">Useful Sites</a></li><li><a href="../../about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>Video editing with Blender</h1><p>Blender 3.0 video sequencer.</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Video, Audio &amp; 3D</h2><nav aria-label="Video, Audio &amp; 3D"><a href="blender.html">Blender</a><a href="blender_3.0.1.html">Blender basics</a><a href="blender_3.0.1_edit-mode.html">Blender edit mode</a><a href="camera_settings.html">Blender camera</a><a href="video_editing_with_Blender.html" aria-current="page">Video editing</a><a href="../Audacity.html">Audacity 3.2.1</a><a href="../work_on_audacity.html">Audacity voice workflow</a></nav><a class="all" href="../../cheatsheets.html">All topics →</a></aside><div class="content">
+<input class="find" type="search" id="filter" placeholder="Search shortcuts" aria-label="Search shortcuts"><p id="none" hidden>No matches.</p><section class="panel"><h2>Playback and timeline</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Spacebar</td><td>Play / pause</td></tr><tr data-item><td>K</td><td>Cut</td></tr><tr data-item><td>X or Delete</td><td>Delete</td></tr><tr data-item><td>Ctrl + Z</td><td>Undo</td></tr><tr data-item><td>Home</td><td>Fit the footage in the timeline</td></tr><tr data-item><td>Ctrl + End</td><td>Set the end frame</td></tr><tr data-item><td>Ctrl + Scroll down / up</td><td>Move the timeline sideways</td></tr><tr data-item><td>Shift + Scroll down / up</td><td>Move the timeline up or down</td></tr><tr data-item><td>Select videos, hold left-click and move</td><td>Move freely</td></tr><tr data-item><td>Select strip, H</td><td>Mute strips</td></tr><tr data-item><td>Select strip, Alt + H</td><td>Unmute strips</td></tr><tr data-item><td>Select strip, Ctrl + H</td><td>Lock strips</td></tr><tr data-item><td>Select strip, Ctrl + Alt + H</td><td>Unlock strips</td></tr><tr data-item><td>Select first strip, Backspace</td><td>Remove gaps</td></tr></tbody></table></div></section><section class="panel"><h2>Playhead</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Page Up</td><td>Jump towards the end of the footage</td></tr><tr data-item><td>Page Down</td><td>Jump towards the start of the footage</td></tr><tr data-item><td>Alt + Page Up</td><td>Jump right to the centre of a strip</td></tr><tr data-item><td>Alt + Page Down</td><td>Jump left to the centre of a strip</td></tr><tr data-item><td>Shift + Left Arrow</td><td>Go to the first frame</td></tr><tr data-item><td>Shift + Right Arrow</td><td>Go to the last frame</td></tr><tr data-item><td>Select videos, Shift + S</td><td>Snap the video to the current frame</td></tr></tbody></table></div></section><section class="panel"><h2>Topics</h2><ul><li>Importing files</li><li>Proxy setup</li><li>Split and cut</li><li>Fade in and fade out</li><li>Transition effects</li><li>Split screen</li><li>Adding text</li><li>Slow motion</li><li>Keyframing</li><li>Render image: F12</li><li>Render animation: Ctrl + F12</li></ul></section><section class="panel"><h2>Output settings</h2><div class="scroll"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr data-item><td>Resolution</td><td>1920 × 1080 or 1280 × 720</td></tr><tr data-item><td>Frame rate</td><td>30 fps</td></tr><tr data-item><td>Output folder</td><td>/home/neo/Desktop/</td></tr><tr data-item><td>File format</td><td>FFmpeg Video</td></tr><tr data-item><td>Container</td><td>MPEG-4</td></tr><tr data-item><td>Video codec</td><td>H.264</td></tr><tr data-item><td>Output quality</td><td>Perceptually lossless</td></tr><tr data-item><td>Encoding speed</td><td>Realtime</td></tr><tr data-item><td>Audio codec</td><td>AAC</td></tr><tr data-item><td>Sample rate</td><td>44100 Hz</td></tr><tr data-item><td>Bitrate</td><td>128 kbit/s</td></tr></tbody></table></div></section>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

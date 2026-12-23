@@ -1,189 +1,32 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 <head>
-    <title>Blender</title>
-<link rel="icon" href="images/html5.gif">
-<link rel="stylesheet" type="text/css" href="#">
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<style>
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
-body{
-    background-color: gray;
-    padding: 10px;
-}
-h1{
-    text-align: center;
-}
-p{
-    white-space: pre-wrap;
-}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blender basics · artificialWorld01</title>
+<meta name="description" content="Blender 3.0.1. A three-button mouse is recommended.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="../../images/star.png">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../script/menu.js" defer></script>
 </head>
 <body>
-
-<h1>Blender 3.0.1</h1>
-<h2>You need three button mouse to use Blender.</h2>
-<hr>
-
-<h2>Basic</h2>
-<p>
-    Toolbar: T
-
-    Transform: N
-
-    Delete: Select object, X, D. / Delete
-
-    3D cursor: Shift+RightClick
-
-    Add: Shift+A.
-
-    Move cursor to center point: Shift+S, Cursor to World Origin(1)
-
-    Goto focal_point: Del
-
-    Undo: Ctrl+Z
-
-    Redo: Ctrl+Shift+Z
-    
-    Duplicate: Shift+D
-
-    Goto home: Home
-    
-    Repeat: Shift+R
-</p>
-<hr>
-
-
-<h2>Viewport</h2>
-<p>
-    Artho mode (2D)
-    Perspective mode (3D)
-
-    Rotate view: Push middle button and Hover.
-    Move view: Shift+Push middle button and hover.
-    Zoom in: (CTRL++) Scroll mouse wheel to computer screen side.
-    Zoom out: (CTRL+-) Scroll mouse wheel to your side.
-    Zoom in, Zoom out: CTRL+Puse middle button and Hover Foreward and Back.
-</p>
-<br>
-
-<h3>View (with NumberPad)</h3>
-<p>
-    View Camera / Normal: 0
-    Artho mode / Perspective mode: 5
-    Focus: .
-</p>
-<br>
-
-<h3>SIDES</h3>
-<p>
-    Front side: 1
-    Back side: CTRL+1
-    Right side: 3
-    Left side: CTRL+3
-    Top side: 7
-    Bottom side: 9
-</p>
-<br>
-<h3>SPIN</h3>
-<p>
-    Spin ACW: 4
-    Spin CW: 6
-    Spin bottom to top: 2
-    Spin top to bottom: 8
-    Extude: E
-</p>
-<br><hr>
-
-<h2>SELECT (Sift+Space, W)</h2>
-<p>
-    Select one by one: (Shift+Click)
-    Select all: A.
-    Deselect all: dubble A.
-    Deselect all: Alt+A
-    Select by drag= B, Click+Drag
-    Deselect by drag= B, Click_middle_button+Drag
-
-    Select by drag: C, click and drag
-
-    (Middle_click and drag to Deselect)
-    (Shift+click and drag to Deselect)
-
-    (Right_click to remove circle)
-    (Esc to remove circle)
-</p>
-<hr>
-
-<h2>MOVE (Sift+Space, G)</h2>
-<p>
-    Free move: Select, G, Hover+Click
-    X accesses move: Select, G, X, Hover, Click
-    Y accesses move: Select, G, Y, Hover, Click
-    Z accesses move: Select, G, Z, Hover, Click
-</p>
-<hr>
-
-<h2>ROTATE (Sift+Space, R)</h2>
-<p>
-    Free rotate: Select, R, Hover+Click
-    X accesses rotate: Select, R, X, Hover, Click
-    Y accesses rotate: Select, R, Y, Hover, Click
-    Z accesses rotate: Select, R, Z, Hover, Click
-    Make normal: Select, Alt+R
-</p>
-<hr>
-
-<h2>SCALE (Sift+Space, S)</h2>
-<p>
-    Free scale: Select, S, Hover+Click
-    X accesses scale: Select, S, X, Hover, Click
-    Y accesses scale: Select, S, Y, Hover, Click
-    Z accesses scale: Select, S, Z, Hover, Click
-    2times bigger: Select, S, 2, Enter
-    half: Select, S, .5, Enter
-    Double scale X accesses: Select, S, X, 2, Enter
-    Make normal: Select, Alt+S
-</p>
-<hr>
-
-<h2>View mode</h2>
-<p>
-    Edit mode/Object mode: Tab
-    Rendered: z, 8
-    Solid: z, 6
-    Material Preview: z, 2
-    Wireframe: z, 4
-
-    Top: `, 8
-    Front: `, 7
-    Back: `, 9
-    Left: `, 4
-    Right: `, 6
-    View Camera: `, 1
-    View Selected: `, 3
-
-    Shift+Z: Solid/Wireframe
-</p>
-<hr>
-
-
-
-
-
-
-<h2>Keyframing</h2>
-<p>
-Duplicate: Shift+D
-Add keyframe: Location, I
-</p>
-<hr>
-
-</p>
-    
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="../../index.html"><img src="../../images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="../../index.html">Home</a></li><li><a href="../../cheatsheets.html">Cheatsheets</a></li><li><a href="../englishSpoken/englishToHindi.html">English</a></li><li><a href="../date_calculator.html">Date Calculator</a></li><li><a href="../../sites.html">Useful Sites</a></li><li><a href="../../about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>Blender basics</h1><p>Blender 3.0.1. A three-button mouse is recommended.</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Video, Audio &amp; 3D</h2><nav aria-label="Video, Audio &amp; 3D"><a href="blender.html">Blender</a><a href="blender_3.0.1.html" aria-current="page">Blender basics</a><a href="blender_3.0.1_edit-mode.html">Blender edit mode</a><a href="camera_settings.html">Blender camera</a><a href="video_editing_with_Blender.html">Video editing</a><a href="../Audacity.html">Audacity 3.2.1</a><a href="../work_on_audacity.html">Audacity voice workflow</a></nav><a class="all" href="../../cheatsheets.html">All topics →</a></aside><div class="content">
+<input class="find" type="search" id="filter" placeholder="Search shortcuts" aria-label="Search shortcuts"><p id="none" hidden>No matches.</p><section class="panel"><h2>Basic</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>T</td><td>Toolbar</td></tr><tr data-item><td>N</td><td>Transform panel</td></tr><tr data-item><td>X then D, or Delete</td><td>Delete the selected object</td></tr><tr data-item><td>Shift + Right-click</td><td>Place the 3D cursor</td></tr><tr data-item><td>Shift + A</td><td>Add an object</td></tr><tr data-item><td>Shift + S, then 1</td><td>Move the cursor to the world origin</td></tr><tr data-item><td>Numpad . (Del)</td><td>Focus on the selected object</td></tr><tr data-item><td>Ctrl + Z</td><td>Undo</td></tr><tr data-item><td>Ctrl + Shift + Z</td><td>Redo</td></tr><tr data-item><td>Shift + D</td><td>Duplicate</td></tr><tr data-item><td>Home</td><td>View everything</td></tr><tr data-item><td>Shift + R</td><td>Repeat last action</td></tr></tbody></table></div></section><section class="panel"><h2>Viewport</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Orthographic mode</td><td>Flat (2D-style) view</td></tr><tr data-item><td>Perspective mode</td><td>3D view</td></tr><tr data-item><td>Hold middle button and move</td><td>Rotate the view</td></tr><tr data-item><td>Shift + middle button and move</td><td>Pan the view</td></tr><tr data-item><td>Scroll wheel forward, or Ctrl + Numpad +</td><td>Zoom in</td></tr><tr data-item><td>Scroll wheel back, or Ctrl + Numpad -</td><td>Zoom out</td></tr><tr data-item><td>Ctrl + middle button, move forward or back</td><td>Smooth zoom</td></tr></tbody></table></div></section><section class="panel"><h2>Number pad views</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>0</td><td>Camera view / normal view</td></tr><tr data-item><td>5</td><td>Orthographic / perspective</td></tr><tr data-item><td>.</td><td>Focus on selection</td></tr><tr data-item><td>1</td><td>Front</td></tr><tr data-item><td>Ctrl + 1</td><td>Back</td></tr><tr data-item><td>3</td><td>Right</td></tr><tr data-item><td>Ctrl + 3</td><td>Left</td></tr><tr data-item><td>7</td><td>Top</td></tr><tr data-item><td>Ctrl + 7</td><td>Bottom</td></tr><tr data-item><td>9</td><td>Opposite view</td></tr><tr data-item><td>4</td><td>Rotate anticlockwise</td></tr><tr data-item><td>6</td><td>Rotate clockwise</td></tr><tr data-item><td>2</td><td>Tilt down</td></tr><tr data-item><td>8</td><td>Tilt up</td></tr><tr data-item><td>E</td><td>Extrude (main keyboard)</td></tr></tbody></table></div></section><section class="panel"><h2>Select (Shift + Space, W)</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Shift + Click</td><td>Select one by one</td></tr><tr data-item><td>A</td><td>Select all</td></tr><tr data-item><td>A, A (double tap)</td><td>Deselect all</td></tr><tr data-item><td>Alt + A</td><td>Deselect all</td></tr><tr data-item><td>B, then drag</td><td>Box select</td></tr><tr data-item><td>B, then drag with middle button</td><td>Box deselect</td></tr><tr data-item><td>C, then click and drag</td><td>Circle select</td></tr><tr data-item><td>C, then middle-drag or Shift-drag</td><td>Circle deselect</td></tr><tr data-item><td>Right-click or Esc</td><td>Leave circle select</td></tr></tbody></table></div></section><section class="panel"><h2>Move (Shift + Space, G)</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Select, G, move + Click</td><td>Free move</td></tr><tr data-item><td>Select, G, X, move, Click</td><td>Move along the X axis</td></tr><tr data-item><td>Select, G, Y, move, Click</td><td>Move along the Y axis</td></tr><tr data-item><td>Select, G, Z, move, Click</td><td>Move along the Z axis</td></tr></tbody></table></div></section><section class="panel"><h2>Rotate (Shift + Space, R)</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Select, R, move + Click</td><td>Free rotate</td></tr><tr data-item><td>Select, R, X, move, Click</td><td>Rotate along the X axis</td></tr><tr data-item><td>Select, R, Y, move, Click</td><td>Rotate along the Y axis</td></tr><tr data-item><td>Select, R, Z, move, Click</td><td>Rotate along the Z axis</td></tr></tbody></table></div></section><section class="panel"><h2>Scale (Shift + Space, S)</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Select, S, move + Click</td><td>Free scale</td></tr><tr data-item><td>Select, S, X, move, Click</td><td>Scale along the X axis</td></tr><tr data-item><td>Select, S, Y, move, Click</td><td>Scale along the Y axis</td></tr><tr data-item><td>Select, S, Z, move, Click</td><td>Scale along the Z axis</td></tr></tbody></table></div></section><section class="panel"><h2>Reset and exact values</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Select, Alt + R</td><td>Reset rotation</td></tr><tr data-item><td>Select, Alt + S</td><td>Reset scale</td></tr><tr data-item><td>Select, S, 2, Enter</td><td>Make twice as big</td></tr><tr data-item><td>Select, S, .5, Enter</td><td>Make half size</td></tr><tr data-item><td>Select, S, X, 2, Enter</td><td>Double the size along X</td></tr></tbody></table></div></section><section class="panel"><h2>View modes</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Tab</td><td>Edit mode / Object mode</td></tr><tr data-item><td>Z, 8</td><td>Rendered</td></tr><tr data-item><td>Z, 6</td><td>Solid</td></tr><tr data-item><td>Z, 2</td><td>Material preview</td></tr><tr data-item><td>Z, 4</td><td>Wireframe</td></tr><tr data-item><td>Shift + Z</td><td>Toggle solid / wireframe</td></tr><tr data-item><td>`, 8</td><td>Top</td></tr><tr data-item><td>`, 7</td><td>Front</td></tr><tr data-item><td>`, 9</td><td>Back</td></tr><tr data-item><td>`, 4</td><td>Left</td></tr><tr data-item><td>`, 6</td><td>Right</td></tr><tr data-item><td>`, 1</td><td>View camera</td></tr><tr data-item><td>`, 3</td><td>View selected</td></tr></tbody></table></div></section><section class="panel" id="keyframing"><h2>Keyframing</h2><div class="scroll"><table><thead><tr><th>Keys / action</th><th>What it does</th></tr></thead><tbody><tr data-item><td>Shift + D</td><td>Duplicate</td></tr><tr data-item><td>I, then Location</td><td>Add a location keyframe</td></tr></tbody></table></div></section>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

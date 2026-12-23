@@ -1,100 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        h1{
-            text-align: center;
-            color: white;
-            background: orange;
-        }
-    </style>
-    <title>Desktop Environment For Linux Applications</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux app shortcuts · artificialWorld01</title>
+<meta name="description" content="Add an application to the start menu, desktop and keyboard. Blender is the example.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="../../images/star.png">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../script/menu.js" defer></script>
 </head>
 <body>
-    <div id="container">
-        <h1>set Desktop environment for Linux applications</h1>
-        <h2>Add into startMenu</h2>
-        <p>1: Creating a file:-</p>
-        <p><b>sudo nano /usr/share/applications/blender.desktop</b></p>
-
-        <pre>
-[Desktop Entry]
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="../../index.html"><img src="../../images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="../../index.html">Home</a></li><li><a href="../../cheatsheets.html">Cheatsheets</a></li><li><a href="../englishSpoken/englishToHindi.html">English</a></li><li><a href="../date_calculator.html">Date Calculator</a></li><li><a href="../../sites.html">Useful Sites</a></li><li><a href="../../about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>Linux app shortcuts</h1><p>Add an application to the start menu, desktop and keyboard. Blender is the example.</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Database &amp; Linux</h2><nav aria-label="Database &amp; Linux"><a href="../../sqlite.html">SQLite</a><a href="../../mysql.html">MySQL</a><a href="../../terminalCommnads.html">Linux terminal</a><a href="alternatives_of_Windows_for_Linux.html">Windows alternatives</a><a href="desktop_environments_for_applications.html" aria-current="page">Linux app shortcuts</a></nav><a class="all" href="../../cheatsheets.html">All topics →</a></aside><div class="content">
+<section class="panel"><h2>Add to the start menu</h2><p>Create the file:</p><pre><code>sudo nano /usr/share/applications/blender.desktop</code></pre><pre><code>[Desktop Entry]
 Type=Application
 Name=Blender-3.4
-Comment=Video Editing Software
+Comment=3D and Video Editing Software
 GenericName=Video Editor
-Exec=./blender
+Exec=/home/neo/myApps/blender-3.4.0-linux-x64/blender
 Icon=/home/neo/myApps/blender-3.4.0-linux-x64/blender.svg
 Path=/home/neo/myApps/blender-3.4.0-linux-x64
-StartupNotify=False
-StartupWMClass=Code
-Categories=Utility;TextEditor;Development;IDE;
-        </pre>
-
-        <p><b>Ctrl+S</b>, <b>Ctrl+X</b></p>
-
-        <p><b>sudo chmod 775 /usr/share/applications/blender.desktop</b></p>
-        <hr>
-
-
-
-        <h2>Add to Desktop</h2>
-        <p>1: changing directory</p>
-        <p><b>cd Desktop</b></p>
-
-        <p>2: Creating a file:-</p>
-        <p><b>sudo nano /usr/share/applications/blender.desktop</b></p>
-
-        <pre>
-[Desktop Entry]
-Type=Application
-Name=Blender-3.4
-Comment=Video Editing Software
-GenericName=Video Editor
-Exec=./blender
-Icon=/home/neo/myApps/blender-3.4.0-linux-x64/blender.svg
-Path=/home/neo/myApps/blender-3.4.0-linux-x64
-StartupNotify=False
-StartupWMClass=Code
-Categories=Utility;TextEditor;Development;IDE;
-        </pre>
-
-        <p><b>Ctrl+S</b>, <b>Ctrl+X</b></p>
-        <hr>
-
-
-
-        <h2>Creating the command</h2>
-
-        <p>1: Creating a file:-</p>
-        <p><b>sudo nano /usr/bin/blender</b></p>
-
-        <pre>
-#!/bin/bash
-/home/neo/myApps/blender-3.4.0-linux-x64/blender
-        </pre>
-
-        <p><b>Ctrl+S</b>, <b>Ctrl+X</b></p>
-
-        <p><b>sudo chmod 775 /usr/bin/blender</b></p>
-        <hr>
-
-
-
-        <h2>Creating shortcut</h2>
-        <p><b>Start/Keyboard/Application Shortcuts/Add</b></p>
-
-        <pre>
-Command: blender
-Press keyboard keys to trigger the command 'blender'.
-        </pre>
-
-        <p><b>Ctrl+S</b>, <b>Ctrl+X</b></p>
-
-        <p><b>sudo chmod 775 /usr/bin/blender</b></p>
-    </div>
+StartupNotify=false
+Categories=Graphics;AudioVideo;</code></pre><p>Save with <b>Ctrl+S</b>, exit with <b>Ctrl+X</b>, then run:</p><pre><code>sudo chmod 644 /usr/share/applications/blender.desktop</code></pre></section><section class="panel"><h2>Add to the desktop</h2><p>Create the same entry on your desktop, then make it executable:</p><pre><code>nano ~/Desktop/blender.desktop
+chmod +x ~/Desktop/blender.desktop</code></pre></section><section class="panel"><h2>Create a command</h2><p>Create the file:</p><pre><code>sudo nano /usr/bin/blender</code></pre><pre><code>#!/bin/bash
+/home/neo/myApps/blender-3.4.0-linux-x64/blender "$@"</code></pre><p>Save and exit, then run:</p><pre><code>sudo chmod 755 /usr/bin/blender</code></pre></section><section class="panel"><h2>Keyboard shortcut</h2><p>Open <b>Start → Keyboard → Application Shortcuts → Add</b>. Enter the command <code>blender</code>, then press the keys that should start it.</p></section>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

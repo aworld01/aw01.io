@@ -1,115 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="images/star.png">
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" type="text/css" href="css/media.css">
-    <script src="script/menu.js" defer></script>
-    <title>MySQL</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MySQL · artificialWorld01</title>
+<meta name="description" content="Data types, commands and queries.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="images/star.png">
+<link rel="stylesheet" href="style.css">
+<script src="script/menu.js" defer></script>
 </head>
 <body>
-    <div class="wrapper">
-        <div class="left items">
-            <a href="sqlite.html">SQLite</a><br>
-            <a href="terminalCommnads.html">terminalCommnads</a><br>
-        </div>
-        <div class="right">
-<pre>
-    Datatype:-
-    NULL = None
-    int = Integer
-    varchar = String
-</pre> 
-            <h1>Commands</h1>
-            <dl>
-                <dt>SHOW DATABASES;</dt>
-                <dd>to check database lists.</dd>
-
-                <dt>SHOW TABLES;</dt>
-                <dd>to check table lists.</dd>
-
-                <dt>CREATE DATABASE Student;</dt>
-                <dd>to create a new database.</dd>
-
-                <dt>CREATE DATABASE IF NOT EXISTS Collage;</dt>
-                <dd>to create a database if not exists.</dd>
-
-                <dt>USE Collage;</dt>
-                <dd>to use database.</dd>
-
-                <dt>SELECT DATABASE();</dt>
-                <dd>to check selected database.</dd>
-
-                <dt>DROP DATABASE myDatabase;</dt>
-                <dd>to delete database.</dd>
-
-                <dt>SHOW TABLES;</dt>
-                <dd>to check tables of selected database</dd>
-
-                <dt>DESC Students;</dt>
-                <dd>to check table datatype.</dd>
-
-                <dt>SHOW COLUMNS FROM Students;</dt>
-                <dd>to check table datatype.</dd>
-
-                <dt>system clear</dt>
-                <dd>to clear mysql terminal.</dd>
-
-                <dt>CTRL+L</dt>
-                <dd>to clear mysql terminal.</dd>
-
-                <dt>exit</dt>
-                <dd>to exit.</dd>
-
-                <dt>quit</dt>
-                <dd>to exit.</dd>
-
-                <dt>CTRL+D</dt>
-                <dd>to exit.</dd>
-            </dl>
-            <hr>
-            <h1>Queries</h1>
-            <dl>
-                <dt>CREATE TABLE Students(name varchar(15), class int, roll_no int, school_name varchar(25));</dt>
-                <dd>to create a table.</dd>
-
-                <dt>INSERT INTO Students(name, class, roll_no, school_name) values('Abdul Zoha', 3, 25, 'MD Jaan Public School');</dt>
-                <dd>to insert values into table</dd>
-
-                <dt>INSERT INTO Students values('Abdul Zoha', 3, 25, 'MD Jaan Public School');</dt>
-                <dd>To directaly insert values into table.</dd>
-
-                <dt>SELECT * FROM Students;</dt>
-                <dd>to see all table records.</dd>
-
-                <dt>SELECT Name FROM Product;</dt>
-                <dd>to see name of all records.</dd>
-
-                <dt>SELECT Name, Quantity FROM Product;</dt>
-                <dd>to see name and quantity of all records.</dd>
-
-                <dt>SHOW WARNINGS;</dt>
-                <dd>to check warnings of selected database.</dd>
-
-                <dt>CREATE TABLE Students(Roll int not null, Name varchar(20), Class varchar(7) not null);</dt>
-                <dd>not null values.</dd>
-
-                <dt>CREATE TABLE Students(Name varchar(30) not null default 'unNamed', Age int not null default 18);</dt>
-                <dd>defalut values.</dd>
-
-                <dt>ALTER TABLE Students DROP COLUMN school;</dt>
-                <dd>no description</dd>
-
-                <dt>ALTER TABLE Students ADD s_no varchar(30);</dt>
-                <dd>no description</dd>
-
-                <dt>DROP TABLE Students;</dt>
-                <dd>to delete table.</dd>
-            </dl>
-        </div>
-    </div>
-    
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="index.html"><img src="images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="index.html">Home</a></li><li><a href="cheatsheets.html">Cheatsheets</a></li><li><a href="subjects/englishSpoken/englishToHindi.html">English</a></li><li><a href="subjects/date_calculator.html">Date Calculator</a></li><li><a href="sites.html">Useful Sites</a></li><li><a href="about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>MySQL</h1><p>Data types, commands and queries.</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Database &amp; Linux</h2><nav aria-label="Database &amp; Linux"><a href="sqlite.html">SQLite</a><a href="mysql.html" aria-current="page">MySQL</a><a href="terminalCommnads.html">Linux terminal</a><a href="subjects/linux/alternatives_of_Windows_for_Linux.html">Windows alternatives</a><a href="subjects/linux/desktop_environments_for_applications.html">Linux app shortcuts</a></nav><a class="all" href="cheatsheets.html">All topics →</a></aside><div class="content">
+<input class="find" type="search" id="filter" placeholder="Search commands" aria-label="Search commands"><p id="none" hidden>No matches.</p><section class="panel"><h2>Data types</h2><div class="scroll"><table><thead><tr><th>MySQL</th><th>Meaning</th></tr></thead><tbody><tr data-item><td>NULL</td><td>Empty value (None in Python)</td></tr><tr data-item><td>INT</td><td>Whole number</td></tr><tr data-item><td>VARCHAR(n)</td><td>Text up to n characters</td></tr></tbody></table></div></section><section class="panel"><h2>Commands</h2><div class="cmds"><div class="cmd" data-item><code>SHOW DATABASES;</code><p>List the databases.</p></div><div class="cmd" data-item><code>SHOW TABLES;</code><p>List the tables in the selected database.</p></div><div class="cmd" data-item><code>CREATE DATABASE Student;</code><p>Create a database.</p></div><div class="cmd" data-item><code>CREATE DATABASE IF NOT EXISTS College;</code><p>Create a database only if it does not exist.</p></div><div class="cmd" data-item><code>USE College;</code><p>Select a database.</p></div><div class="cmd" data-item><code>SELECT DATABASE();</code><p>Show the selected database.</p></div><div class="cmd danger" data-item><code>DROP DATABASE myDatabase;</code><p>Delete a database.</p></div><div class="cmd" data-item><code>DESC Students;</code><p>Show a table’s columns and data types.</p></div><div class="cmd" data-item><code>SHOW COLUMNS FROM Students;</code><p>Show a table’s columns and data types.</p></div><div class="cmd" data-item><code>system clear</code><p>Clear the MySQL terminal.</p></div><div class="cmd" data-item><code>Ctrl+L</code><p>Clear the MySQL terminal.</p></div><div class="cmd" data-item><code>exit</code><p>Exit MySQL.</p></div><div class="cmd" data-item><code>quit</code><p>Exit MySQL.</p></div><div class="cmd" data-item><code>Ctrl+D</code><p>Exit MySQL.</p></div></div></section><section class="panel"><h2>Queries</h2><div class="cmds"><div class="cmd" data-item><code>CREATE TABLE Students(name VARCHAR(15), class INT, roll_no INT, school_name VARCHAR(25));</code><p>Create a table.</p></div><div class="cmd" data-item><code>INSERT INTO Students(name, class, roll_no, school_name) VALUES('Abdul Zoha', 3, 25, 'MD Jaan Public School');</code><p>Insert a row.</p></div><div class="cmd" data-item><code>INSERT INTO Students VALUES('Abdul Zoha', 3, 25, 'MD Jaan Public School');</code><p>Insert a row without naming the columns.</p></div><div class="cmd" data-item><code>SELECT * FROM Students;</code><p>Show all records.</p></div><div class="cmd" data-item><code>SELECT name FROM Students;</code><p>Show the names only.</p></div><div class="cmd" data-item><code>SELECT name, roll_no FROM Students;</code><p>Show names and roll numbers.</p></div><div class="cmd" data-item><code>SHOW WARNINGS;</code><p>Show warnings from the last statement.</p></div><div class="cmd" data-item><code>CREATE TABLE Students(Roll INT NOT NULL, Name VARCHAR(20), Class VARCHAR(7) NOT NULL);</code><p>Columns that cannot be empty.</p></div><div class="cmd" data-item><code>CREATE TABLE Students(Name VARCHAR(30) NOT NULL DEFAULT 'unNamed', Age INT NOT NULL DEFAULT 18);</code><p>Columns with default values.</p></div><div class="cmd danger" data-item><code>ALTER TABLE Students DROP COLUMN school_name;</code><p>Delete a column.</p></div><div class="cmd" data-item><code>ALTER TABLE Students ADD s_no VARCHAR(30);</code><p>Add a column.</p></div><div class="cmd danger" data-item><code>DROP TABLE Students;</code><p>Delete a table.</p></div></div></section>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
 </body>
 </html>

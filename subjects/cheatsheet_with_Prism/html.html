@@ -1,355 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="./prism/prism.css">
-    <script src="./prism/prism.js" defer></script>
-    <title>Home</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML tags · artificialWorld01</title>
+<meta name="description" content="This HTML cheatsheet is for you.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="icon" href="../../images/star.png">
+<link rel="stylesheet" href="prism/prism.css">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../script/menu.js" defer></script>
 </head>
 <body>
-    <nav>
-        <span class="logo"><img src="logo.png" alt="ArtificialWorld01"></span>
-        <div class="content center">
-            This HTML cheatsheet is for you....
-        </div>
-    </nav>
-    <div class="container">
-        <ol><li>
-                HTML Boilerplate: This is the HTML boilerplate.
-<pre class="line-numbers">
-<code class="language-html">
-&lt;!DOCTYPE html&gt;
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="nav" id="top">
+<a class="brand" href="../../index.html"><img src="../../images/star.png" alt="" width="38" height="38"><span class="brand-text">artificialWorld01</span></a>
+<nav class="menuRight" id="menuPanel" aria-label="Main navigation"><ul id="menu"><li><a href="../../index.html">Home</a></li><li><a href="../../cheatsheets.html">Cheatsheets</a></li><li><a href="../englishSpoken/englishToHindi.html">English</a></li><li><a href="../date_calculator.html">Date Calculator</a></li><li><a href="../../sites.html">Useful Sites</a></li><li><a href="../../about.html">About</a></li></ul></nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme"><span aria-hidden="true">&#9790;</span></button>
+<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span aria-hidden="true">&#9776;</span></button>
+</div></header>
+<main id="content">
+<div class="pagehead"><div class="mesh" aria-hidden="true"></div><div class="inner"><h1>HTML tags</h1><p>This HTML cheatsheet is for you.</p></div></div>
+<div class="shell has-side"><aside class="side"><h2>Programming &amp; Web</h2><nav aria-label="Programming &amp; Web"><a href="../python/index_python.html">Python</a><a href="html.html" aria-current="page">HTML tags</a><a href="css.html">Starter code</a><a href="../HTML_file_path.html">HTML file paths</a><a href="../../js_topics.html">JavaScript topics</a></nav><a class="all" href="../../cheatsheets.html">All topics →</a></aside><div class="content">
+<section class="panel"><h2>HTML boilerplate</h2><pre class="line-numbers"><code class="language-markup">&lt;!DOCTYPE html&gt;
 &lt;html lang="en"&gt;
 &lt;head&gt;
     &lt;meta charset="UTF-8"&gt;
-    &lt;meta http-equiv="X-UA-Compatible" content="IE=edge"&gt;
     &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
     &lt;title&gt;This is the title&lt;/title&gt;
 &lt;/head&gt;
 &lt;body&gt;
-    &lt;p&gt;Hello world&lt;p&gt;
+    &lt;p&gt;Hello world&lt;/p&gt;
 &lt;/body&gt;
-&lt;/html&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                Link tag
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;link rel="stylesheet" type="text/css" href="#"&gt;
-</code>
-</pre>
-
-            <li>
-                Title tag
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;title&gt;This is title tag...&lt;/title&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                Heading tag  (h1-h6)
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;h1&gt;This is heading...&lt;/h1&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                Paragraph tag
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;p&gt;This is paragraph...&lt;/p&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                Span tag
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;span&gt;span&lt;/span&gt; tag.
-</code>
-</pre>
-            </li>
-
-            <li>
-                div tag
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;div&gt;div&lt;/div&gt; tag.
-</code>
-</pre>
-            </li>
-
-            <li>
-                Body background
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;body background="Images/italy.jpg"&gt; &lt;/body&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                Italic tag
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;i&gt;italic&lt;/i&gt; tag example.
-</code>
-</pre>
-            </li>
-
-            <li>
-                Underline tag
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;u&gt;underline&lt;/u&gt; tag example.
-</code>
-</pre>
-            </li>
-
-            <li>
-                Bold tag
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;b&gt;bold&lt;/b&gt; tag example.
-</code>
-</pre>
-            </li>
-
-            <li>
-                Strike tag
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;s&gt;strike&lt;/s&gt; tag example.
-</code>
-</pre>
-            </li>
-
-            <li>
-                Super script
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;sup&gt;super&lt;/sup&gt; script example.
-</code>
-</pre>
-            </li>
-
-            <li>
-                Sub script
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;sub&gt;sub&lt;/sub&gt; script example.
-</code>
-</pre>
-            </li>
-
-            <li>
-                Sub script
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;sub&gt;sub&lt;/sub&gt; script example.
-</code>
-</pre>
-            </li>
-
-            <li>
-                Font
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;font color="red" size="2" face="arial"&gt;font&lt;/font&gt; tag example.
-</code>
-</pre>
-            </li>
-
-            <li>
-                Comment
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;!-- This is a single line HTML Comment --&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                img src
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;img src="Images/italy.jpg" alt="Image" title="This is an Image." width="300" height="200"&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                br tag
-<pre class="line-numbers">
-<code class="language-py">
-    This is &lt;br&gt;my friend.
-</code>
-</pre>
-            </li>
-
-            <li>
-                hr tag
-<pre class="line-numbers">
-<code class="language-py">
-    He is &lt;hr&gt;your friend.
-</code>
-</pre>
-            </li>
-
-            <li>
-                &amp;nbsp; (space)
-<pre class="line-numbers">
-<code class="language-py">
-    Who are &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; you?
-</code>
-</pre>
-            </li>
-
-            <li>
-                href tag.
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;a href="google.com"&gt;Google&lt;/a&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                pre tag.
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;pre&gt;
-    Hello
-        world
-    how are you?
-    &lt;/pre&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                marquee tag.
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;marquee&gt;Hello world...&lt;/marquee&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                Ordered list
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;ol&gt;
-        &lt;li&gt;Item-1&lt;/li&gt;
-        &lt;li&gt;Item-2&lt;/li&gt;
-        &lt;li&gt;Item-3&lt;/li&gt;
-    &lt;/ol&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                Unordered list
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;ul&gt;
-        &lt;li&gt;Item-1&lt;/li&gt;
-        &lt;li&gt;Item-2&lt;/li&gt;
-        &lt;li&gt;Item-3&lt;/li&gt;
-    &lt;/ul&gt;
-</code>
-</pre>
-            </li>
-
-            <li>
-                Description list
-<pre class="line-numbers">
-<code class="language-py">
-    &lt;dl&gt;
-        &lt;dt&gt;lsb_release -a&lt;/dt&gt;
-            &lt;dd&gt;to check the version of KaliLinux&lt;/dd&gt;
-        &lt;dt&gt;uname -r&lt;/dt&gt;
-            &lt;dd&gt;to see the released version of kernel.&lt;/dd&gt;
-    &lt;/dl&gt;
-</code>
-</pre>
-            </li>
-        </ol>
-        
-        <ol>
-            <h2>Font</h2>
-            <li>color="red"</li>
-            <li>size="1-7"</li>
-            <li>face="arial"</li>
-
-            <h2>Heading</h2>
-            <li>align="center"</li>
-            <li>align="right"</li>
-
-            <h2>Ul</h2>
-            <li>type="square"</li>
-            <li>type="circle"</li>
-            <li>type="disc" (default)</li>
-
-            <h2>Ol</h2>
-            <li>type="a"</li>
-            <li>type="A"</li>
-            <li>type="i"</li>
-            <li>type="I"</li>
-            <li>type="1" (default)</li>
-
-            <h2>img src</h2>
-            <li>alt="Italy"</li>
-            <li>width="300"</li>
-            <li>height="200"</li>
-            <li>border="5"</li>
-            <li>align="left"</li>
-            <li>align="right"</li>
-
-            <h2>p</h2>
-            <li>align="justify"</li>
-            <li>align="right"</li>
-            <li>align="center"</li>
-
-            <h2>marquee</h2>
-            <li>scrollamount="15"</li>
-            <li>behavior="alternate"</li>
-            <li>behavior="slide"</li>
-            <li>hehavior="slide"</li>
-            <li>loop="3"</li>
-            <li>onmouseover="stop()"</li>
-            <li>onmouseout="start()"</li>
-            <li>direction="right"</li>
-            <li>direction="up"</li>
-            <li>height="500"</li>
-            <li>width="200"</li>
-
-            <h2>table</h2>
-            <li>border="1"</li>
-            <li>bordercolor="red"</li>
-            <li>width="990"</li>
-            <li>height="150"</li>
-            <li>align="center"</li>
-            <li>align="right"</li>
-            <li>valign="top"</li>
-            <li>valign="bottom"</li>
-            <li>bgcolor="skyblue"</li>
-            <li>cellspacing="7"</li>
-            <li>cellpadding="10"</li>
-        </ol>
-
-
+&lt;/html&gt;</code></pre></section><section class="panel"><h2>Link tag (stylesheet)</h2><pre class="line-numbers"><code class="language-markup">&lt;link rel="stylesheet" href="style.css"&gt;</code></pre></section><section class="panel"><h2>Title tag</h2><pre class="line-numbers"><code class="language-markup">&lt;title&gt;This is the title&lt;/title&gt;</code></pre></section><section class="panel"><h2>Heading tags (h1–h6)</h2><pre class="line-numbers"><code class="language-markup">&lt;h1&gt;This is a heading&lt;/h1&gt;</code></pre></section><section class="panel"><h2>Paragraph</h2><pre class="line-numbers"><code class="language-markup">&lt;p&gt;This is a paragraph.&lt;/p&gt;</code></pre></section><section class="panel"><h2>Span</h2><pre class="line-numbers"><code class="language-markup">This is a &lt;span&gt;span&lt;/span&gt; tag.</code></pre></section><section class="panel"><h2>Div</h2><pre class="line-numbers"><code class="language-markup">&lt;div&gt;This is a div.&lt;/div&gt;</code></pre></section><section class="panel"><h2>Body background (old style)</h2><pre class="line-numbers"><code class="language-markup">&lt;body background="Images/italy.jpg"&gt;&lt;/body&gt;</code></pre></section><section class="panel"><h2>Italic</h2><pre class="line-numbers"><code class="language-markup">This is an &lt;i&gt;italic&lt;/i&gt; example.</code></pre></section><section class="panel"><h2>Underline</h2><pre class="line-numbers"><code class="language-markup">This is an &lt;u&gt;underline&lt;/u&gt; example.</code></pre></section><section class="panel"><h2>Bold</h2><pre class="line-numbers"><code class="language-markup">This is a &lt;b&gt;bold&lt;/b&gt; example.</code></pre></section><section class="panel"><h2>Strikethrough</h2><pre class="line-numbers"><code class="language-markup">This is a &lt;s&gt;strikethrough&lt;/s&gt; example.</code></pre></section><section class="panel"><h2>Superscript</h2><pre class="line-numbers"><code class="language-markup">x&lt;sup&gt;2&lt;/sup&gt;</code></pre></section><section class="panel"><h2>Subscript</h2><pre class="line-numbers"><code class="language-markup">H&lt;sub&gt;2&lt;/sub&gt;O</code></pre></section><section class="panel"><h2>Font (obsolete, use CSS)</h2><pre class="line-numbers"><code class="language-markup">&lt;font color="red" size="2" face="arial"&gt;Font example&lt;/font&gt;</code></pre></section><section class="panel"><h2>Comment</h2><pre class="line-numbers"><code class="language-markup">&lt;!-- This is a single-line HTML comment --&gt;</code></pre></section><section class="panel"><h2>Image</h2><pre class="line-numbers"><code class="language-markup">&lt;img src="Images/italy.jpg" alt="Italy" title="This is an image." width="300" height="200"&gt;</code></pre></section><section class="panel"><h2>Line break</h2><pre class="line-numbers"><code class="language-markup">This is&lt;br&gt;my friend.</code></pre></section><section class="panel"><h2>Horizontal rule</h2><pre class="line-numbers"><code class="language-markup">He is&lt;hr&gt;your friend.</code></pre></section><section class="panel"><h2>Non-breaking space</h2><pre class="line-numbers"><code class="language-markup">Who are &amp;nbsp;&amp;nbsp;&amp;nbsp; you?</code></pre></section><section class="panel"><h2>Anchor (link)</h2><pre class="line-numbers"><code class="language-markup">&lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;</code></pre></section><section class="panel"><h2>Preformatted text</h2><pre class="line-numbers"><code class="language-markup">&lt;pre&gt;
+Hello
+    world
+How are you?
+&lt;/pre&gt;</code></pre></section><section class="panel"><h2>Marquee (obsolete)</h2><pre class="line-numbers"><code class="language-markup">&lt;marquee&gt;Hello world...&lt;/marquee&gt;</code></pre></section><section class="panel"><h2>Ordered list</h2><pre class="line-numbers"><code class="language-markup">&lt;ol&gt;
+    &lt;li&gt;Item 1&lt;/li&gt;
+    &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ol&gt;</code></pre></section><section class="panel"><h2>Unordered list</h2><pre class="line-numbers"><code class="language-markup">&lt;ul&gt;
+    &lt;li&gt;Item 1&lt;/li&gt;
+    &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ul&gt;</code></pre></section><section class="panel"><h2>Description list</h2><pre class="line-numbers"><code class="language-markup">&lt;dl&gt;
+    &lt;dt&gt;uname -r&lt;/dt&gt;
+    &lt;dd&gt;Shows the kernel release.&lt;/dd&gt;
+&lt;/dl&gt;</code></pre></section><section class="panel"><h2>Common attributes</h2><p class="note ">Many of these attributes are old. Modern pages use CSS instead.</p><div class="scroll"><table><thead><tr><th>Tag</th><th>Attributes</th></tr></thead><tbody><tr data-item><td>font</td><td>color="red", size="1-7", face="arial"</td></tr><tr data-item><td>Headings</td><td>align="center", align="right"</td></tr><tr data-item><td>ul</td><td>type="square", "circle", "disc" (default)</td></tr><tr data-item><td>ol</td><td>type="a", "A", "i", "I", "1" (default)</td></tr><tr data-item><td>img</td><td>alt, width, height, border, align="left" or "right"</td></tr><tr data-item><td>p</td><td>align="justify", "right", "center"</td></tr><tr data-item><td>marquee</td><td>scrollamount="15", behavior="alternate" or "slide", loop="3", onmouseover="this.stop()", onmouseout="this.start()", direction="right" or "up", height, width</td></tr><tr data-item><td>table</td><td>border, bordercolor, width, height, align, valign="top" or "bottom", bgcolor, cellspacing, cellpadding</td></tr></tbody></table></div></section>
+</div></div>
+</main>
+<footer class="footer"><p>&copy; <span id="year">2026</span> artificialWorld01. For educational purposes.</p><a class="to-top" href="#top">Back to top &uarr;</a></footer>
+<button class="fab" id="fab" type="button" aria-label="Back to top">&uarr;</button>
+<script src="prism/prism.js"></script>
 </body>
 </html>
